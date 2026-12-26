@@ -1,0 +1,31 @@
+# Render Blueprint for the museum API.
+# Render dashboard -> New -> Blueprint -> choose this repository.
+# Fill the values marked sync: false in the Render dashboard.
+services:
+  - type: web
+    name: muse-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: USD_TO_RWF
+        sync: false
+      - key: USD_TO_RWF_AS_OF
+        sync: false
+      - key: USD_TO_RWF_SOURCE
+        value: National Bank of Rwanda
+      - key: CURATOR_ENABLED
+        value: "false"
+      - key: OLLAMA_BASE_URL
+        sync: false
+      - key: OLLAMA_MODEL
+        sync: false
