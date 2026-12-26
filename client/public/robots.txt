@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /bookmarks
+
+# Replace museum.example.com with your production domain before deploy.
+Sitemap: https://museum.example.com/sitemap.xml

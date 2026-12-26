@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace museum.example.com with your production domain before deploy. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://museum.example.com/</loc></url>
+  <url><loc>https://museum.example.com/about</loc></url>
+  <url><loc>https://museum.example.com/artwork/mona-lisa</loc></url>
+  <url><loc>https://museum.example.com/artwork/salvator-mundi</loc></url>
+  <url><loc>https://museum.example.com/artwork/the-starry-night</loc></url>
+  <url><loc>https://museum.example.com/artwork/imigongo</loc></url>
+  <url><loc>https://museum.example.com/artwork/portrait-of-elisabeth-lederer</loc></url>
+  <url><loc>https://museum.example.com/artwork/blossoming-chestnut-trees</loc></url>
+  <url><loc>https://museum.example.com/artwork/harlequin</loc></url>
+  <url><loc>https://museum.example.com/artwork/reclining-nude</loc></url>
+  <url><loc>https://museum.example.com/artwork/portrait-of-adele-bloch-bauer-i</loc></url>
+  <url><loc>https://museum.example.com/artwork/the-scream</loc></url>
+  <url><loc>https://museum.example.com/artwork/girl-with-a-pearl-earring</loc></url>
+  <url><loc>https://museum.example.com/artwork/the-night-watch</loc></url>
+  <url><loc>https://museum.example.com/artwork/the-great-wave</loc></url>
+  <url><loc>https://museum.example.com/artwork/interchange</loc></url>
+  <url><loc>https://museum.example.com/artwork/shot-sage-blue-marilyn</loc></url>
+  <url><loc>https://museum.example.com/artwork/agaseke-baskets</loc></url>
+  <url><loc>https://museum.example.com/artwork/royal-drums</loc></url>
+  <url><loc>https://museum.example.com/artwork/art-for-peace</loc></url>
+</urlset>
