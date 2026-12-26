@@ -1,0 +1,16 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+logs/
+*.log
+npm-debug.log*
+
+# Local tooling
+.freebuff/
+.cloud-attachments/
+.tmp/
